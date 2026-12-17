@@ -17,16 +17,23 @@
   width: 80px;
   margin: 0 auto 0 0;
   align-items: left;
-  justify-content: left; /* Pushes items to opposite edges */
+  justify-content: left;
   margin-left: 1px;
 
 }
 
 .title{
   text-align: center;
-  color: rgb(209, 56, 0);
-  font-family: gothic;
   padding: 10px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 6rem;
+  font-weight: 900;
+  background-image: url(../text.jpg) ;
+  background-clip: text;
+  text-transform: uppercase;
+  color: transparent;
+  filter: drop-shadow(2px, 2px, 2px, black);
+ 
 }
 .details{
   font-family: calibri;
@@ -93,18 +100,29 @@
 
  /* about image */
  .about {
-  background-image: url(../about.jpg);
+  background-image: url(../aboutpage.jpg);
+  background-size: cover;
   
  }
 
  .heading {
-  color: rgb(89, 156, 0);
   text-align: center;
-  font-family: calibri
+  font-family: 'Poppins', sans-serif;
+  font-size:60px;
+  font-weight: 900;
+  background-image: url(../about.jpg);
+  background-size: cover;
+  background-clip: text;
+  text-transform: uppercase;
+  color: transparent;
+  filter: drop-shadow(2px, 2px, 2px, black);
+
  }
 
  .info {
   color: rgb(184, 1, 1);
+  font-family: 'poppins';
+  font-size: 30px;
  }
 
 

@@ -1,7 +1,7 @@
 const About = () => {
   return (
     <header className='about'>
-      <h1 className='heading'>About Dev Jackson Wamai M.</h1>
+      <h1 className='heading'>Biography</h1>
 
       <img className='pic' src='../pic.jpeg' alt='Jackson image'></img>
 

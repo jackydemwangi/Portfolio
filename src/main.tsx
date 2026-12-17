@@ -10,5 +10,5 @@ createRoot(document.getElementById('root')!).render(
     <script src='./Contact'/>
     <script src='./About'/>
 
-  </StrictMode>,
+  </StrictMode>
 )

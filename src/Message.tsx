@@ -7,7 +7,7 @@ function Message(){
         <label className='search' for='search'>Search:</label>
          <input type='text' placeholder='Search' />  
 
-        <h1 className="title">Jackson Wamai M.</h1>
+        <h1 className="title">Dev. Jackson</h1>
         <div className='details'>
         <p>I am a multidisciplinary technologist whose background bridges: 
              <b> software engineering | security | data | design.</b> 
