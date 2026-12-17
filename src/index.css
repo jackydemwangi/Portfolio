@@ -1,0 +1,144 @@
+
+.home{
+  background-image: url('../jack.jpg');
+  background-size: cover;
+  background-position: center;
+}
+.nav{
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  background-color: rgb(114, 23, 0);
+  font-family: algeria;
+
+}
+
+.logo {
+  width: 80px;
+  margin: 0 auto 0 0;
+  align-items: left;
+  justify-content: left; /* Pushes items to opposite edges */
+  margin-left: 1px;
+
+}
+
+.title{
+  text-align: center;
+  color: rgb(209, 56, 0);
+  font-family: gothic;
+  padding: 10px;
+}
+.details{
+  font-family: calibri;
+  color: rgba(212, 211, 211, 0.934)
+}
+
+.block{
+  color: rgba(1, 166, 249, 0.982);
+  font-family: algeria;
+}
+
+.search {
+  color: rgb(36, 221, 3);
+  font-family: algeria;
+  align-items: center;
+}
+ .footer {
+  background-color: white;
+  color: black;
+  text-align: center;
+  padding: 1px;
+  margin-top: 1px;
+ }
+
+ .button {
+  display: inline-block;
+  padding: 5px 10px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.button-link:hover {
+  background-color: #0056b3;
+ }
+
+/*style of contact page*/
+.contact {
+  background-image: url('../contact.jpg');
+}
+.topic {
+  text-align: center;
+  padding: 10px;
+  font-family: algeria;
+  color: rgb(15, 0, 213);
+}
+.form{
+  display: block;
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 0 auto;
+  gap: 15px;   
+  color:rgb(5, 58, 252);
+ }
+
+ .text {
+  color: greenyellow;
+  font-family: alice;
+ }
+
+ /* about image */
+ .about {
+  background-image: url(../about.jpg);
+  
+ }
+
+ .heading {
+  color: rgb(89, 156, 0);
+  text-align: center;
+  font-family: calibri
+ }
+
+ .info {
+  color: rgb(184, 1, 1);
+ }
+
+
+.pic {
+  width: 200px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+}
+
+.table {
+  width: 50%;
+  border-collapse: collapse; 
+  font-family: sans-serif;
+  margin: 5px 0;
+  background-color: grey;
+  color: rgb(0, 0, 0)
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #dddddd;
+}
+
+tbody tr:nth-of-type(even) {
+  background-color: #f3f3f3;
+}
+
+tbody tr:hover {
+  background-color: #e9ecef;
+}
+.header {
+  color: white
+  
+}
